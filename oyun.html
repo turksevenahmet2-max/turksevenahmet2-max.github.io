@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Güncelleme var</title>
+<style>
+  *{box-sizing:border-box;margin:0}
+  body{min-height:100vh;display:flex;align-items:center;justify-content:center;
+    padding:24px;text-align:center;background:#14213d;color:#fff;
+    font-family:system-ui,Arial,sans-serif}
+  h1{font-size:clamp(2rem,9vw,4rem);margin-bottom:16px}
+  p{font-size:1.15rem;line-height:1.6;color:#cbd5e1}
+  .cubuk{width:min(320px,80vw);height:14px;margin:32px auto 0;border-radius:7px;
+    background:repeating-linear-gradient(45deg,#fca311 0 14px,#000 14px 28px);
+    background-size:200% 100%;animation:kay 6s linear infinite}
+  @keyframes kay{to{background-position:-396px 0}}
+  @media (prefers-reduced-motion:reduce){.cubuk{animation:none}}
+</style>
+</head>
+<body>
+  <main>
+    <h1>Güncelleme var</h1>
+    <p>Oyun şu anda güncelleniyor.<br>Lütfen daha sonra tekrar gel.</p>
+    <div class="cubuk" aria-hidden="true"></div>
+  </main>
+</body>
+</html>
